@@ -1,0 +1,44 @@
+# Track GSD-related directories
+# (Everything else ignored at end)
+
+# Logs and temp files
+*.log
+.DS_Store
+*~
+
+# User-specific files
+history.jsonl
+.credentials.json
+stats-cache.json
+settings.json
+settings.local.json
+statusline-command.sh
+statusline.js
+sudoers
+
+# Session/cache data
+session-env/
+cache/
+debug/
+paste-cache/
+shell-snapshots/
+file-history/
+telemetry/
+
+# User projects and state
+projects/
+todos/
+tasks/
+plans/
+
+# Downloads and hooks
+downloads/
+hooks/
+
+# Package management
+package.json
+gsd-file-manifest.json
+
+# Plugins and skills (keep only GSD)
+plugins/
+skills/
